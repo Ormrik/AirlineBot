@@ -13,8 +13,8 @@ A local OpenAI-powered chat app grounded in the Q&A entries in
 1. Clone the repository and open its folder:
 
    ```powershell
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   cd YOUR-REPOSITORY
+   git clone https://github.com/Ormrik/AirlineBot.git
+   cd AirlineBot
    ```
 
 2. Install Python dependencies:
@@ -45,7 +45,7 @@ From the project folder, add the GitHub repository as the `origin` remote if
 it is not already configured, then commit and push:
 
 ```powershell
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git remote add origin https://github.com/Ormrik/AirlineBot.git
 git add app.py requirements.txt README.md .gitignore Airline_QA_Dataset_for_LLM_Training.xlsx
 git commit -m "Add SkyNova support chatbot"
 git push -u origin main
