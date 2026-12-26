@@ -1,6 +1,6 @@
 # SkyNova Support Bot
 
-A local OpenAI-powered chat app grounded in the Q&A entries in
+A Streamlit chat app grounded in the Q&A entries in
 `Airline_QA_Dataset_for_LLM_Training.xlsx`.
 
 ## Requirements
@@ -34,10 +34,25 @@ A local OpenAI-powered chat app grounded in the Q&A entries in
 4. Start the app:
 
    ```powershell
-   python app.py
+   streamlit run app.py
    ```
 
-5. Open [http://127.0.0.1:5000](http://127.0.0.1:5000).
+5. Open the local URL printed by Streamlit.
+
+## Deploy to Streamlit Community Cloud
+
+1. Push the repository to GitHub, including `app.py`,
+   `requirements.txt`, and the Excel dataset.
+2. In Streamlit Community Cloud, create an app from the repository and set
+   the main file path to `app.py`.
+3. Add your key in the app's **Settings > Secrets**:
+
+   ```toml
+   OPENAI_API_KEY = "your-openai-api-key"
+   ```
+
+   The local `.env` file is excluded from Git and is not deployed with the app.
+   Add the key to Streamlit secrets; do not commit it to GitHub.
 
 ## Publish changes to GitHub
 
